@@ -1,3 +1,6 @@
+<img width="1240" height="963" alt="FSL1" src="https://github.com/user-attachments/assets/91b6dfe8-2105-4190-ac3c-60127a748754" />
+
+
 # Simple To-Do List App
 
 A lightweight task manager built with Node.js and Express for the backend and plain HTML/CSS/JavaScript for the frontend.
