@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple To-Do List</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <h1>To-Do List</h1>
+        <p>Add, edit, and delete tasks with a simple Node.js + Express backend.</p>
+      </header>
+
+      <section class="task-form-panel">
+        <form id="task-form">
+          <div class="form-row">
+            <label for="title">Task</label>
+            <input id="title" name="title" type="text" placeholder="Enter task title" required />
+          </div>
+          <div class="form-row">
+            <label for="description">Description</label>
+            <textarea id="description" name="description" rows="3" placeholder="Optional details"></textarea>
+          </div>
+          <div class="grid-cols-2">
+            <div class="form-row">
+              <label for="priority">Priority</label>
+              <select id="priority" name="priority">
+                <option>Medium</option>
+                <option>Low</option>
+                <option>High</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="dueDate">Due date</label>
+              <input id="dueDate" name="dueDate" type="date" />
+            </div>
+          </div>
+          <div class="form-row checkbox-row">
+            <label><input id="important" name="important" type="checkbox" /> Mark as important</label>
+          </div>
+          <div class="form-actions">
+            <button type="button" id="cancel-button" class="secondary">Cancel</button>
+            <button type="submit">Add task</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="tasks-panel">
+        <div class="tasks-header">
+          <h2>Your tasks</h2>
+          <span id="task-count">0 tasks</span>
+        </div>
+        <div id="tasks-list" class="tasks-list"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
